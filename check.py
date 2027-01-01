@@ -32,9 +32,11 @@ def check(where, fees):
 d = json.load(open('data.json', encoding='utf-8'))
 if set(d) != {'rev', 'fees', 'countries', 'sendTo'}:
     errors.append('top level fields')
-datetime.datetime.strptime(str(d['rev']), '%Y%m%d')
+if datetime.datetime.strptime(str(d['rev']), '%Y%m%d') > datetime.datetime.now() + datetime.timedelta(days=2):
+    errors.append('rev is in the future: phones would refuse every file before that day')
 if not re.fullmatch(r'\d{4}-\d{2}', d['fees']['updated']):
     errors.append('fees.updated')
+datetime.date.fromisoformat(d['fees']['transferDate'])  # the day the transfer prices were collected
 for k in ('withdraw', 'pay', 'transfer', 'receive', 'local', 'instant', 'otherAtm', 'accountFee', 'atm'):
     check(k, d['fees'][k])
 for c, v in d['countries'].items():

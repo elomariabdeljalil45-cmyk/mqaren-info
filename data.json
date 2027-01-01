@@ -2,6 +2,7 @@
  "rev": 20270101,
  "fees": {
   "updated": "2027-01",
+  "transferDate": "2027-01-01",
   "withdraw": [
    {"name": "CIH Bank", "fixedUsd": 3.5, "overUsd": 4, "ht": true, "asOf": "2025-07"},
    {"name": "Attijariwafa bank", "fixedUsd": 1, "old": true, "asOf": "2024-11"},
@@ -25,15 +26,16 @@
    {"name": "Crédit Agricole du Maroc", "approx": true, "asOf": "2025-05"}
   ],
   "transfer": [
-   {"name": "TapTap Send", "asOf": "2026-12"},
-   {"name": "LemFi", "asOf": "2026-12", "pct": 0.549},
-   {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 3.08},
-   {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.65},
-   {"name": "Remitly", "asOf": "2026-12", "pct": 0.823},
-   {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99, "pct": 0.428},
-   {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.99, "pct": 0.858},
-   {"name": "Ria (cash)", "asOf": "2026-12", "fixedEur": 3.89, "pct": 2.16},
-   {"name": "Wise", "asOf": "2026-12", "fixedEur": 7.7, "pct": 2.032, "approx": true}
+   {"name": "TapTap Send", "asOf": "2027-01"},
+   {"name": "MoneyGram", "asOf": "2027-01", "fixedEur": 3.61},
+   {"name": "Remitly", "asOf": "2027-01", "pct": 0.847},
+   {"name": "Western Union (cash)", "asOf": "2027-01", "fixedEur": 3.99, "pct": 0.11},
+   {"name": "LemFi", "asOf": "2027-01", "pct": 1.123},
+   {"name": "Sendwave", "asOf": "2027-01", "fixedEur": 1.99, "pct": 0.798},
+   {"name": "Orange Money", "asOf": "2027-01", "fixedEur": 2.99, "pct": 1.199},
+   {"name": "TransferGo", "asOf": "2027-01", "fixedEur": 11.08, "pct": 0.307, "approx": true},
+   {"name": "Ria (cash)", "asOf": "2027-01", "fixedEur": 3.89, "pct": 2.593},
+   {"name": "Wise", "asOf": "2027-01", "fixedEur": 7.7, "pct": 2.032, "approx": true}
   ],
   "receive": [
    {"name": "CIH Bank", "pct": 0.125, "minPctDh": 150, "ht": true, "asOf": "2025-07"},
@@ -374,63 +376,67 @@
   "DZ": {
    "cur": "DZD",
    "list": [
-    {"name": "TransferGo", "asOf": "2026-12", "pct": 0.38},
-    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 2.99, "pct": 2.709},
-    {"name": "Wise", "asOf": "2026-12", "fixedEur": 8, "pct": 5.17, "approx": true}
+    {"name": "TransferGo", "asOf": "2027-01", "pct": 0.42},
+    {"name": "Remitly", "asOf": "2027-01", "fixedEur": 2.99, "pct": 2.29},
+    {"name": "Wise", "asOf": "2027-01", "fixedEur": 8, "pct": 5.5, "approx": true}
    ]
   },
   "TN": {
    "cur": "TND",
    "list": [
-    {"name": "TapTap Send", "asOf": "2026-12", "pct": 0.61},
-    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.99, "pct": 0.349},
-    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 0.99, "pct": 1.113},
-    {"name": "LemFi", "asOf": "2026-12", "pct": 1.807},
-    {"name": "TransferGo", "asOf": "2026-12", "pct": 1.855},
-    {"name": "Remitly", "asOf": "2026-12", "pct": 2.188},
-    {"name": "Ria (cash)", "asOf": "2026-12", "fixedEur": 3.4, "pct": 3.304},
-    {"name": "Wise", "asOf": "2026-12", "fixedEur": 8, "pct": 2.08}
+    {"name": "TapTap Send", "asOf": "2027-01", "pct": 0.472},
+    {"name": "LemFi", "asOf": "2027-01", "pct": 0.773},
+    {"name": "Western Union (cash)", "asOf": "2027-01", "fixedEur": 3.99, "pct": 0.075},
+    {"name": "MoneyGram", "asOf": "2027-01", "fixedEur": 0.99, "pct": 1.073},
+    {"name": "TransferGo", "asOf": "2027-01", "pct": 2.129},
+    {"name": "Remitly", "asOf": "2027-01", "pct": 2.878},
+    {"name": "WorldRemit (cash)", "asOf": "2027-01", "fixedEur": 2.99, "pct": 2.592},
+    {"name": "Ria (cash)", "asOf": "2027-01", "fixedEur": 3.4, "pct": 2.99},
+    {"name": "Wise", "asOf": "2027-01", "fixedEur": 8, "pct": 3.29, "approx": true}
    ]
   },
   "SN": {
    "cur": "XOF",
    "list": [
-    {"name": "LemFi", "asOf": "2026-12"},
-    {"name": "TapTap Send", "asOf": "2026-12"},
-    {"name": "TransferGo", "asOf": "2026-12", "pct": 0.2},
-    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
-    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 1.49},
-    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 1.9},
-    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 3.79},
-    {"name": "WorldRemit (cash)", "asOf": "2026-12", "fixedEur": 0.99, "pct": 0.8},
-    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.66, "pct": 0.667}
+    {"name": "LemFi", "asOf": "2027-01"},
+    {"name": "TapTap Send", "asOf": "2027-01"},
+    {"name": "TransferGo", "asOf": "2027-01", "pct": 0.2},
+    {"name": "Ria", "fixedEur": 1.4, "asOf": "2027-01"},
+    {"name": "Sendwave", "asOf": "2027-01", "fixedEur": 1.49},
+    {"name": "MoneyGram", "asOf": "2027-01", "fixedEur": 1.49},
+    {"name": "Remitly", "asOf": "2027-01", "fixedEur": 1.9},
+    {"name": "Orange Money", "asOf": "2027-01", "fixedEur": 3.79},
+    {"name": "WorldRemit (cash)", "asOf": "2027-01", "fixedEur": 0.99, "pct": 0.8},
+    {"name": "Western Union (cash)", "asOf": "2027-01", "fixedEur": 3.66, "pct": 0.667}
    ]
   },
   "CI": {
    "cur": "XOF",
    "list": [
-    {"name": "LemFi", "asOf": "2026-12"},
-    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
-    {"name": "Ria", "asOf": "2026-12", "fixedEur": 1.9},
-    {"name": "TapTap Send", "asOf": "2026-12", "fixedEur": 2},
-    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99},
-    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 2.66, "pct": 0.667},
-    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 2.66, "pct": 0.667},
-    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 4.32, "pct": 2.333}
+    {"name": "LemFi", "asOf": "2027-01"},
+    {"name": "Sendwave", "asOf": "2027-01", "fixedEur": 1.49},
+    {"name": "Ria", "asOf": "2027-01", "fixedEur": 1.9},
+    {"name": "TapTap Send", "asOf": "2027-01", "fixedEur": 2},
+    {"name": "Orange Money", "asOf": "2027-01", "fixedEur": 2.99},
+    {"name": "Western Union (cash)", "asOf": "2027-01", "fixedEur": 2.66, "pct": 0.667},
+    {"name": "MoneyGram", "asOf": "2027-01", "fixedEur": 2.66, "pct": 0.667},
+    {"name": "WorldRemit", "pct": 1.85, "asOf": "2027-01"},
+    {"name": "Remitly", "asOf": "2027-01", "fixedEur": 4.32, "pct": 2.333},
+    {"name": "TransferGo", "pct": 5.034, "asOf": "2027-01"}
    ]
   },
   "ML": {
    "cur": "XOF",
    "list": [
-    {"name": "LemFi", "asOf": "2026-12"},
-    {"name": "Ria", "asOf": "2026-12"},
-    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
-    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 1.99},
-    {"name": "WorldRemit", "asOf": "2026-12", "fixedEur": 1.99},
-    {"name": "TapTap Send", "asOf": "2026-12", "fixedEur": 2},
-    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99},
-    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 4.99},
-    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 6.99}
+    {"name": "LemFi", "asOf": "2027-01"},
+    {"name": "Ria", "asOf": "2027-01", "fixedEur": 0.8},
+    {"name": "Sendwave", "asOf": "2027-01", "fixedEur": 1.49},
+    {"name": "Remitly", "asOf": "2027-01", "fixedEur": 1.99},
+    {"name": "WorldRemit", "asOf": "2027-01", "fixedEur": 1.99},
+    {"name": "TapTap Send", "asOf": "2027-01", "fixedEur": 2},
+    {"name": "Orange Money", "asOf": "2027-01", "fixedEur": 2.99},
+    {"name": "MoneyGram", "asOf": "2027-01", "fixedEur": 4.99},
+    {"name": "Western Union (cash)", "asOf": "2027-01", "fixedEur": 6.99}
    ]
   },
   "CM": {
