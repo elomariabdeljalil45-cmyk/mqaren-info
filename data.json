@@ -1,0 +1,321 @@
+{
+ "rev": 20270101,
+ "fees": {
+  "updated": "2027-01",
+  "withdraw": [
+   {"name": "CIH Bank", "fixedUsd": 3.5, "overUsd": 4, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "fixedUsd": 1, "old": true, "asOf": "2024-11"},
+   {"name": "Banque Populaire", "pct": 2, "old": true, "asOf": "2024-11"},
+   {"name": "Bank of Africa", "pct": 2.2, "minDh": 20, "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "pct": 1.7, "fixedDh": 20, "ht": true, "note": "Visa Classic", "asOf": "2026-03"},
+   {"name": "BMCI", "fixedUsd": 1.35, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 17.27, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "pct": 2.5, "old": true, "asOf": "2025-07"},
+   {"name": "CFG Bank", "pct": 2.2, "ht": true, "old": true, "asOf": "2024-01"}
+  ],
+  "pay": [
+   {"name": "CIH Bank", "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "asOf": "2026-12"},
+   {"name": "Banque Populaire", "asOf": "2025-11"},
+   {"name": "Bank of Africa", "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "asOf": "2026-03"},
+   {"name": "BMCI", "pct": 1.85, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "pct": 2.2, "minDh": 15, "old": true, "asOf": "2024-11"},
+   {"name": "Saham Bank (ex-Société Générale)", "asOf": "2026-12"},
+   {"name": "Crédit Agricole du Maroc", "approx": true, "asOf": "2025-05"}
+  ],
+  "transfer": [
+   {"name": "TapTap Send", "asOf": "2026-12"},
+   {"name": "LemFi", "asOf": "2026-12", "pct": 0.549},
+   {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 3.08},
+   {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.65},
+   {"name": "Remitly", "asOf": "2026-12", "pct": 0.823},
+   {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99, "pct": 0.428},
+   {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.99, "pct": 0.858},
+   {"name": "Ria (cash)", "asOf": "2026-12", "fixedEur": 3.89, "pct": 2.16},
+   {"name": "Wise", "asOf": "2026-12", "fixedEur": 7.7, "pct": 2.032, "approx": true}
+  ],
+  "receive": [
+   {"name": "CIH Bank", "pct": 0.125, "minPctDh": 150, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "pct": 0.125, "minPctDh": 150, "fixedDh": 12, "ht": true, "asOf": "2026-04"},
+   {"name": "Banque Populaire", "pct": 0.1, "fixedDh": 30, "ht": true, "note": "MRE", "asOf": "2026-11"},
+   {"name": "Bank of Africa", "pct": 0.125, "minPctDh": 150, "ht": true, "asOf": "2026-05"},
+   {"name": "Crédit du Maroc", "pct": 0.15, "minPctDh": 100, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "pct": 0.15, "minPctDh": 100, "fixedDh": 60, "ht": true, "asOf": "2026-01"}
+  ],
+  "atm": [
+   {"name": "CIH Bank", "fixedDh": 20, "maxDh": 3000, "approx": true, "asOf": "2026-03"},
+   {"name": "Attijariwafa bank", "fixedDh": 25, "maxDh": 4000, "approx": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 25, "maxDh": 3000, "approx": true, "asOf": "2026-03"},
+   {"name": "Banque Populaire", "fixedDh": 28, "maxDh": 3000, "approx": true, "asOf": "2026-03"},
+   {"name": "Bank of Africa", "fixedDh": 30, "maxDh": 4000, "approx": true, "asOf": "2026-03"}
+  ],
+  "transferOut": []
+ },
+ "countries": {
+  "FR": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "Fortuneo (Fosfo)", "asOf": "2026"},
+    {"name": "BoursoBank (Welcome)", "pct": 1.69, "firstFree": true, "asOf": "2026"},
+    {"name": "La Banque Postale", "pct": 2.3, "fix": 3.3, "asOf": "2026"},
+    {"name": "Société Générale", "pct": 2.7, "fix": 3, "asOf": "2026-10"},
+    {"name": "BNP Paribas", "pct": 2.9, "fix": 3, "asOf": "2026-10"},
+    {"name": "Crédit Agricole", "pct": 2.42, "fix": 3.8, "approx": true, "asOf": "2026-03"}
+   ],
+   "pay": [
+    {"name": "Fortuneo (Fosfo)", "asOf": "2026"},
+    {"name": "BoursoBank (Welcome)", "asOf": "2026"},
+    {"name": "La Banque Postale", "pct": 2.3, "asOf": "2026"},
+    {"name": "Société Générale", "pct": 2.7, "fix": 1, "asOf": "2026-10"},
+    {"name": "BNP Paribas", "pct": 2.9, "fix": 0.9, "asOf": "2026-10"},
+    {"name": "Crédit Agricole", "pct": 2.42, "fix": 0.38, "approx": true, "asOf": "2026-03"}
+   ]
+  },
+  "ES": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "ING", "fix": 2, "fx": 3, "asOf": "2026-10"},
+    {"name": "Santander", "pct": 4.5, "min": 3.5, "approx": true, "asOf": "2026-10"},
+    {"name": "Sabadell", "pct": 4.5, "min": 4, "approx": true, "asOf": "2026-10"},
+    {"name": "BBVA", "pct": 4.5, "min": 3, "fx": 3, "asOf": "2026-10"},
+    {"name": "CaixaBank", "pct": 4.5, "min": 4, "fx": 3.95, "asOf": "2026-10"},
+    {"name": "Unicaja", "pct": 4, "min": 3.5, "fx": 3.95, "asOf": "2026-10"}
+   ],
+   "pay": [
+    {"name": "BBVA", "pct": 3, "free": 300, "asOf": "2026-10"},
+    {"name": "Santander", "pct": 3, "asOf": "2026-10"},
+    {"name": "ING", "pct": 3, "asOf": "2026-10"},
+    {"name": "Sabadell", "pct": 3.5, "asOf": "2026-10"},
+    {"name": "CaixaBank", "pct": 3.95, "asOf": "2026-10"},
+    {"name": "Unicaja", "pct": 3.95, "asOf": "2026-10"}
+   ]
+  },
+  "IT": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "BancoPosta", "pct": 1.3, "fix": 2.58, "asOf": "2026-10"},
+    {"name": "UniCredit (MyOne)", "pct": 1.75, "fix": 2, "asOf": "2026-06"},
+    {"name": "Intesa Sanpaolo (XME)", "pct": 2, "min": 0.5, "fix": 2, "approx": true, "asOf": "2026-07"}
+   ],
+   "pay": [
+    {"name": "BancoPosta", "pct": 1.3, "asOf": "2026-10"},
+    {"name": "UniCredit (MyOne)", "pct": 1.75, "asOf": "2026-06"},
+    {"name": "Intesa Sanpaolo (XME)", "pct": 2, "min": 0.5, "approx": true, "asOf": "2026-07"}
+   ]
+  },
+  "BE": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "KBC", "pct": 0.61, "fix": 2.12, "fx": 1.94, "approx": true, "asOf": "2026-03"},
+    {"name": "BNP Paribas Fortis", "pct": 1.9, "fix": 5, "asOf": "2026-03"},
+    {"name": "Belfius", "pct": 2.5, "fix": 5, "asOf": "2026-03"},
+    {"name": "ING", "pct": 4.2025, "fix": 4.24, "asOf": "2026-03"}
+   ],
+   "pay": [
+    {"name": "KBC", "pct": 1.6, "asOf": "2026-12"},
+    {"name": "Belfius", "pct": 1.5, "fix": 2, "asOf": "2026-03"},
+    {"name": "BNP Paribas Fortis", "pct": 1.21, "min": 0.6, "fx": 1.9, "asOf": "2026-03"},
+    {"name": "ING", "pct": 3.9, "fix": 0.61, "asOf": "2026-03"}
+   ]
+  },
+  "NL": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "ABN AMRO", "pct": 1.2, "fix": 2.25, "asOf": "2026-07"},
+    {"name": "ING", "pct": 1.4, "fix": 3.5, "asOf": "2026-06"},
+    {"name": "Rabobank (Standaard)", "pct": 1.4, "fix": 3.5, "asOf": "2026-07"}
+   ],
+   "pay": [
+    {"name": "ABN AMRO", "pct": 1.2, "fix": 0.15, "asOf": "2026-11"},
+    {"name": "ING", "pct": 1.4, "asOf": "2026-11"},
+    {"name": "Rabobank (Standaard)", "pct": 1.4, "asOf": "2026-12"}
+   ]
+  },
+  "DE": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "DKB (Aktiv)", "asOf": "2026-12"},
+    {"name": "N26", "pct": 1.7, "asOf": "2026-12"},
+    {"name": "ING", "pct": 2.2, "asOf": "2026-12"},
+    {"name": "Commerzbank", "pct": 1, "min": 5.98, "asOf": "2026-12"},
+    {"name": "Sparkasse", "pct": 1, "min": 6, "approx": true, "asOf": "2026-12"},
+    {"name": "Deutsche Bank", "pct": 1, "min": 5.99, "fx": 0.5, "asOf": "2026-12"}
+   ],
+   "pay": [
+    {"name": "DKB (Aktiv)", "asOf": "2026-12"},
+    {"name": "N26", "asOf": "2026-12"},
+    {"name": "Commerzbank", "pct": 1, "min": 2.5, "asOf": "2026-12"},
+    {"name": "Deutsche Bank", "pct": 1, "min": 1.5, "fx": 0.5, "asOf": "2026-12"},
+    {"name": "Sparkasse", "pct": 2, "approx": true, "asOf": "2026-12"},
+    {"name": "ING", "pct": 2.2, "asOf": "2026-12"}
+   ]
+  },
+  "GB": {
+   "cur": "GBP",
+   "withdraw": [
+    {"name": "Starling", "asOf": "2026-12"},
+    {"name": "Monzo", "pct": 3, "free": 200, "asOf": "2026-12"},
+    {"name": "NatWest", "pct": 2.75, "asOf": "2026-12"},
+    {"name": "Santander", "pct": 2.95, "asOf": "2026-12"},
+    {"name": "Barclays", "pct": 2.99, "asOf": "2026-12"},
+    {"name": "HSBC", "pct": 2, "min": 1.75, "cap": 5, "fx": 2.75, "asOf": "2026-12"}
+   ],
+   "pay": [
+    {"name": "Starling", "asOf": "2026-12"},
+    {"name": "Monzo", "asOf": "2026-12"},
+    {"name": "NatWest", "pct": 2.75, "asOf": "2026-12"},
+    {"name": "HSBC", "pct": 2.75, "asOf": "2026-12"},
+    {"name": "Santander", "pct": 2.95, "asOf": "2026-12"},
+    {"name": "Barclays", "pct": 2.99, "asOf": "2026-12"}
+   ]
+  },
+  "CA": {
+   "cur": "CAD",
+   "withdraw": [
+    {"name": "RBC", "pct": 2.5, "fix": 5, "asOf": "2026-11"},
+    {"name": "Scotiabank", "pct": 2.5, "fix": 5, "asOf": "2026-11"},
+    {"name": "CIBC", "pct": 2.5, "fix": 5, "asOf": "2026-11"},
+    {"name": "TD", "pct": 3.5, "fix": 5, "asOf": "2026-11"}
+   ],
+   "pay": [
+    {"name": "RBC", "pct": 2.5, "asOf": "2026-11"},
+    {"name": "Scotiabank", "pct": 2.5, "asOf": "2026-11"},
+    {"name": "CIBC", "pct": 2.5, "asOf": "2026-11"},
+    {"name": "TD", "pct": 3.5, "asOf": "2026-11"}
+   ]
+  },
+  "US": {
+   "cur": "USD",
+   "withdraw": [
+    {"name": "Charles Schwab", "asOf": "2026-12"},
+    {"name": "Capital One 360", "asOf": "2026-12"},
+    {"name": "Citibank", "pct": 3, "fix": 2.5, "asOf": "2026-12"},
+    {"name": "Chase", "pct": 3, "fix": 5, "asOf": "2026-12"},
+    {"name": "Bank of America", "pct": 3, "fix": 5, "asOf": "2026-12"},
+    {"name": "Wells Fargo", "pct": 3, "fix": 5, "approx": true, "asOf": "2026-12"}
+   ],
+   "pay": [
+    {"name": "Charles Schwab", "asOf": "2026-12"},
+    {"name": "Capital One 360", "asOf": "2026-12"},
+    {"name": "Citibank", "pct": 3, "asOf": "2026-12"},
+    {"name": "Chase", "pct": 3, "asOf": "2026-12"},
+    {"name": "Bank of America", "pct": 3, "asOf": "2026-12"},
+    {"name": "Wells Fargo", "pct": 3, "asOf": "2026-12"}
+   ]
+  },
+  "SA": {
+   "cur": "SAR",
+   "withdraw": [
+    {"name": "Alinma Bank", "approx": true, "vat": 15, "pct": 3, "cap": 25, "fx": 2, "asOf": "2026-10"},
+    {"name": "Al Rajhi Bank", "approx": true, "vat": 15, "pct": 3, "cap": 25, "fx": 2, "asOf": "2026-10"},
+    {"name": "SNB (AlAhli)", "approx": true, "vat": 15, "pct": 3, "cap": 25, "fx": 2, "asOf": "2026-10"},
+    {"name": "Riyad Bank", "approx": true, "vat": 15, "pct": 3, "cap": 25, "fx": 2, "asOf": "2026-10"}
+   ],
+   "pay": [
+    {"name": "Alinma Bank", "approx": true, "vat": 15, "pct": 2, "asOf": "2026-10"},
+    {"name": "Al Rajhi Bank", "approx": true, "vat": 15, "pct": 2, "asOf": "2026-10"},
+    {"name": "SNB (AlAhli)", "approx": true, "vat": 15, "pct": 2, "asOf": "2026-10"},
+    {"name": "Riyad Bank", "approx": true, "vat": 15, "pct": 2, "asOf": "2026-10"}
+   ]
+  },
+  "AE": {
+   "cur": "AED",
+   "withdraw": [
+    {"name": "Emirates NBD", "pct": 1.99, "fix": 21, "asOf": "2026-01"},
+    {"name": "ADCB", "pct": 2, "fix": 21, "approx": true, "asOf": ""},
+    {"name": "First Abu Dhabi Bank", "pct": 2.61, "fix": 21, "approx": true, "asOf": ""}
+   ],
+   "pay": [
+    {"name": "Emirates NBD", "pct": 1.99, "asOf": "2026-01"},
+    {"name": "ADCB", "pct": 2, "approx": true, "asOf": ""},
+    {"name": "First Abu Dhabi Bank", "pct": 2.61, "approx": true, "asOf": ""}
+   ]
+  }
+ },
+ "sendTo": {
+  "DZ": {
+   "cur": "DZD",
+   "list": [
+    {"name": "TransferGo", "asOf": "2026-12", "pct": 0.38},
+    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 2.99, "pct": 2.709},
+    {"name": "Wise", "asOf": "2026-12", "fixedEur": 8, "pct": 5.17, "approx": true}
+   ]
+  },
+  "TN": {
+   "cur": "TND",
+   "list": [
+    {"name": "TapTap Send", "asOf": "2026-12", "pct": 0.61},
+    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.99, "pct": 0.349},
+    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 0.99, "pct": 1.113},
+    {"name": "LemFi", "asOf": "2026-12", "pct": 1.807},
+    {"name": "TransferGo", "asOf": "2026-12", "pct": 1.855},
+    {"name": "Remitly", "asOf": "2026-12", "pct": 2.188},
+    {"name": "Ria (cash)", "asOf": "2026-12", "fixedEur": 3.4, "pct": 3.304},
+    {"name": "Wise", "asOf": "2026-12", "fixedEur": 8, "pct": 2.08}
+   ]
+  },
+  "SN": {
+   "cur": "XOF",
+   "list": [
+    {"name": "LemFi", "asOf": "2026-12"},
+    {"name": "TapTap Send", "asOf": "2026-12"},
+    {"name": "TransferGo", "asOf": "2026-12", "pct": 0.2},
+    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
+    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 1.49},
+    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 1.9},
+    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 3.79},
+    {"name": "WorldRemit (cash)", "asOf": "2026-12", "fixedEur": 0.99, "pct": 0.8},
+    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 3.66, "pct": 0.667}
+   ]
+  },
+  "CI": {
+   "cur": "XOF",
+   "list": [
+    {"name": "LemFi", "asOf": "2026-12"},
+    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
+    {"name": "Ria", "asOf": "2026-12", "fixedEur": 1.9},
+    {"name": "TapTap Send", "asOf": "2026-12", "fixedEur": 2},
+    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99},
+    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 2.66, "pct": 0.667},
+    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 2.66, "pct": 0.667},
+    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 4.32, "pct": 2.333}
+   ]
+  },
+  "ML": {
+   "cur": "XOF",
+   "list": [
+    {"name": "LemFi", "asOf": "2026-12"},
+    {"name": "Ria", "asOf": "2026-12"},
+    {"name": "Sendwave", "asOf": "2026-12", "fixedEur": 1.49},
+    {"name": "Remitly", "asOf": "2026-12", "fixedEur": 1.99},
+    {"name": "WorldRemit", "asOf": "2026-12", "fixedEur": 1.99},
+    {"name": "TapTap Send", "asOf": "2026-12", "fixedEur": 2},
+    {"name": "Orange Money", "asOf": "2026-12", "fixedEur": 2.99},
+    {"name": "MoneyGram", "asOf": "2026-12", "fixedEur": 4.99},
+    {"name": "Western Union (cash)", "asOf": "2026-12", "fixedEur": 6.99}
+   ]
+  },
+  "CM": {
+   "cur": "XAF",
+   "list": [
+    {"name": "Remitly", "asOf": "2025-08", "pct": 1.26, "approx": true},
+    {"name": "ACE Money Transfer", "asOf": "2025-08", "fixedEur": 0.99, "pct": 1.15, "approx": true},
+    {"name": "MoneyGram (cash)", "asOf": "2025-08", "pct": 1.93, "approx": true},
+    {"name": "WorldRemit", "asOf": "2025-08", "fixedEur": 1.99, "pct": 1.28, "approx": true},
+    {"name": "Western Union (cash)", "asOf": "2025-08", "fixedEur": 3.99, "pct": 1.59, "approx": true},
+    {"name": "Ria (cash)", "asOf": "2025-08", "fixedEur": 6.4, "pct": 1.26, "approx": true}
+   ]
+  },
+  "EG": {
+   "cur": "EGP",
+   "list": [
+    {"name": "MoneyGram", "asOf": "2025-08", "fixedEur": 0.99, "pct": 1.42, "approx": true},
+    {"name": "Western Union", "asOf": "2025-08", "fixedEur": 1.99, "pct": 1.95, "approx": true},
+    {"name": "Remitly", "asOf": "2025-08", "fixedEur": 2.99, "pct": 1.3, "approx": true},
+    {"name": "Wise", "asOf": "2025-08", "fixedEur": 8.58, "pct": 0.02, "approx": true},
+    {"name": "Ria (cash)", "asOf": "2025-08", "fixedEur": 4.5, "pct": 4.14, "approx": true}
+   ]
+  }
+ }
+}
