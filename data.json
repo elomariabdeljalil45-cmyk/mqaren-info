@@ -83,7 +83,7 @@
    {"name": "Saham Bank (ex-Société Générale)", "fixedDh": 6, "ht": true, "asOf": "2026-03"},
    {"name": "Crédit Agricole du Maroc", "fixedDh": 6, "asOf": "2025-05"}
   ],
-  "account": [
+  "accountFee": [
    {"name": "CIH Bank", "fixedDh": 180, "ht": true, "asOf": "2025-07"},
    {"name": "Attijariwafa bank", "fixedDh": 216, "ht": true, "asOf": "2026-04"},
    {"name": "Banque Populaire", "fixedDh": 120, "approx": true, "asOf": "2025-11"},

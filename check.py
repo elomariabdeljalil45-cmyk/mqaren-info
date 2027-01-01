@@ -35,7 +35,7 @@ if set(d) != {'rev', 'fees', 'countries', 'sendTo'}:
 datetime.datetime.strptime(str(d['rev']), '%Y%m%d')
 if not re.fullmatch(r'\d{4}-\d{2}', d['fees']['updated']):
     errors.append('fees.updated')
-for k in ('withdraw', 'pay', 'transfer', 'receive', 'local', 'instant', 'otherAtm', 'account', 'atm'):
+for k in ('withdraw', 'pay', 'transfer', 'receive', 'local', 'instant', 'otherAtm', 'accountFee', 'atm'):
     check(k, d['fees'][k])
 for c, v in d['countries'].items():
     for k in ('withdraw', 'pay'):
