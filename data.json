@@ -86,7 +86,7 @@
   "accountFee": [
    {"name": "CIH Bank", "fixedDh": 180, "ht": true, "asOf": "2025-07"},
    {"name": "Attijariwafa bank", "fixedDh": 216, "ht": true, "asOf": "2026-04"},
-   {"name": "Banque Populaire", "fixedDh": 120, "approx": true, "asOf": "2025-11"},
+   {"name": "Banque Populaire", "fixedDh": 168, "ht": true, "asOf": "2025-11"},
    {"name": "Bank of Africa", "fixedDh": 260, "ht": true, "asOf": "2026-05"},
    {"name": "Al Barid Bank", "fixedDh": 180.4, "asOf": "2026-03"},
    {"name": "BMCI", "fixedDh": 260, "ht": true, "asOf": "2026-03"},
