@@ -299,6 +299,27 @@
     {"name": "Nordea", "pct": 1.65, "asOf": "2026-12"}
    ]
   },
+  "NO": {
+   "cur": "NOK",
+   "withdraw": [
+    {"name": "Sbanken", "fx": 1.99, "asOf": "2026-06"},
+    {"name": "Bulder", "fx": 2, "asOf": "2026-06"},
+    {"name": "Storebrand", "fix": 35, "fx": 1.95, "asOf": "2026-06"},
+    {"name": "SpareBank 1 SMN", "fix": 35, "fx": 2, "asOf": "2026-06"},
+    {"name": "DNB", "fix": 40, "fx": 1.99, "asOf": "2026-06"},
+    {"name": "Nordea", "pct": 0.5, "fix": 35, "fx": 2, "asOf": "2026-06"},
+    {"name": "SpareBank 1 Sør-Norge", "pct": 0.5, "fix": 40, "fx": 2, "asOf": "2026-06"}
+   ],
+   "pay": [
+    {"name": "Sbanken", "fx": 1.99, "asOf": "2026-06"},
+    {"name": "Bulder", "fx": 2, "asOf": "2026-06"},
+    {"name": "Storebrand", "fx": 1.95, "asOf": "2026-06"},
+    {"name": "SpareBank 1 SMN", "fx": 2, "asOf": "2026-06"},
+    {"name": "DNB", "fx": 1.99, "asOf": "2026-06"},
+    {"name": "Nordea", "fx": 2, "asOf": "2026-06"},
+    {"name": "SpareBank 1 Sør-Norge", "fx": 2, "asOf": "2026-06"}
+   ]
+  },
   "CH": {
    "cur": "CHF",
    "withdraw": [
