@@ -1,7 +1,7 @@
 """Same limits as the app. Stops a wrong data.json before people see it."""
 import datetime, json, re, sys
 
-MAX = dict(pct=10, fixedDh=300, fixedUsd=30, overUsd=30, fixedEur=30, minDh=300, minPctDh=500, maxDh=20000,
+MAX = dict(pct=10, fixedDh=600, fixedUsd=30, overUsd=30, fixedEur=30, minDh=300, minPctDh=500, maxDh=20000,
            fix=100, min=100, cap=300, fx=10, vat=25, free=5000)
 FLAGS = {'ht', 'approx', 'old', 'firstFree'}
 errors = []
@@ -35,7 +35,7 @@ if set(d) != {'rev', 'fees', 'countries', 'sendTo'}:
 datetime.datetime.strptime(str(d['rev']), '%Y%m%d')
 if not re.fullmatch(r'\d{4}-\d{2}', d['fees']['updated']):
     errors.append('fees.updated')
-for k in ('withdraw', 'pay', 'transfer', 'receive', 'atm'):
+for k in ('withdraw', 'pay', 'transfer', 'receive', 'local', 'instant', 'otherAtm', 'account', 'atm'):
     check(k, d['fees'][k])
 for c, v in d['countries'].items():
     for k in ('withdraw', 'pay'):

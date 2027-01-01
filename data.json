@@ -50,6 +50,50 @@
    {"name": "Banque Populaire", "fixedDh": 28, "maxDh": 3000, "approx": true, "asOf": "2026-03"},
    {"name": "Bank of Africa", "fixedDh": 30, "maxDh": 4000, "approx": true, "asOf": "2026-03"}
   ],
+  "local": [
+   {"name": "CIH Bank", "fixedDh": 10, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "fixedDh": 22, "ht": true, "asOf": "2026-04"},
+   {"name": "Banque Populaire", "fixedDh": 10, "ht": true, "asOf": "2025-11"},
+   {"name": "Bank of Africa", "fixedDh": 15, "ht": true, "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "fixedDh": 11, "asOf": "2026-03"},
+   {"name": "BMCI", "fixedDh": 13, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 10, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "fixedDh": 10, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit Agricole du Maroc", "fixedDh": 20, "asOf": "2025-05"}
+  ],
+  "instant": [
+   {"name": "CIH Bank", "fixedDh": 15, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "fixedDh": 16, "ht": true, "asOf": "2026-04"},
+   {"name": "Banque Populaire", "fixedDh": 13.5, "ht": true, "asOf": "2025-11"},
+   {"name": "Bank of Africa", "fixedDh": 15, "ht": true, "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "fixedDh": 16.5, "asOf": "2026-03"},
+   {"name": "BMCI", "fixedDh": 15, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 15, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "fixedDh": 15, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit Agricole du Maroc", "fixedDh": 25, "asOf": "2025-05"}
+  ],
+  "otherAtm": [
+   {"name": "CIH Bank", "fixedDh": 6, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "fixedDh": 6, "asOf": "2026-04"},
+   {"name": "Banque Populaire", "fixedDh": 6, "asOf": "2025-11"},
+   {"name": "Bank of Africa", "fixedDh": 6, "ht": true, "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "fixedDh": 6, "asOf": "2026-03"},
+   {"name": "BMCI", "fixedDh": 6, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 6, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "fixedDh": 6, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit Agricole du Maroc", "fixedDh": 6, "asOf": "2025-05"}
+  ],
+  "account": [
+   {"name": "CIH Bank", "fixedDh": 180, "ht": true, "asOf": "2025-07"},
+   {"name": "Attijariwafa bank", "fixedDh": 216, "ht": true, "asOf": "2026-04"},
+   {"name": "Banque Populaire", "fixedDh": 120, "approx": true, "asOf": "2025-11"},
+   {"name": "Bank of Africa", "fixedDh": 260, "ht": true, "asOf": "2026-05"},
+   {"name": "Al Barid Bank", "fixedDh": 180.4, "asOf": "2026-03"},
+   {"name": "BMCI", "fixedDh": 260, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit du Maroc", "fixedDh": 260, "ht": true, "asOf": "2026-03"},
+   {"name": "Saham Bank (ex-Société Générale)", "fixedDh": 280, "ht": true, "asOf": "2026-03"},
+   {"name": "Crédit Agricole du Maroc", "fixedDh": 220, "asOf": "2025-05"}
+  ],
   "transferOut": []
  },
  "countries": {
@@ -230,6 +274,99 @@
     {"name": "Emirates NBD", "pct": 1.99, "asOf": "2026-01"},
     {"name": "ADCB", "pct": 2, "approx": true, "asOf": ""},
     {"name": "First Abu Dhabi Bank", "pct": 2.61, "approx": true, "asOf": ""}
+   ]
+  },
+  "SE": {
+   "cur": "SEK",
+   "withdraw": [
+    {"name": "ICA Banken", "pct": 1.65, "fix": 20, "asOf": "2026-12"},
+    {"name": "Länsförsäkringar", "pct": 1.5, "fix": 35, "asOf": "2026-12"},
+    {"name": "Swedbank", "pct": 1.65, "fix": 35, "asOf": "2026-12"},
+    {"name": "SEB", "pct": 1.65, "fix": 35, "asOf": "2026-12"},
+    {"name": "Danske Bank", "pct": 1.75, "fix": 40, "asOf": "2026-12"},
+    {"name": "Handelsbanken", "pct": 1.65, "fix": 40, "asOf": "2026-12"},
+    {"name": "Nordea", "pct": 1.65, "fix": 40, "asOf": "2026-12"}
+   ],
+   "pay": [
+    {"name": "ICA Banken", "pct": 1.65, "asOf": "2026-12"},
+    {"name": "Länsförsäkringar", "pct": 1.5, "asOf": "2026-12"},
+    {"name": "Swedbank", "pct": 1.65, "asOf": "2026-12"},
+    {"name": "SEB", "pct": 1.65, "asOf": "2026-12"},
+    {"name": "Danske Bank", "pct": 1.75, "asOf": "2026-12"},
+    {"name": "Handelsbanken", "pct": 1.65, "asOf": "2026-12"},
+    {"name": "Nordea", "pct": 1.65, "asOf": "2026-12"}
+   ]
+  },
+  "CH": {
+   "cur": "CHF",
+   "withdraw": [
+    {"name": "neon free", "pct": 1.5, "fx": 0.35, "asOf": "2026-12"},
+    {"name": "PostFinance", "fix": 5, "fx": 1.5, "asOf": "2026-11"},
+    {"name": "Yuh", "fix": 4.9, "fx": 0.95, "approx": true, "asOf": "2026-12"},
+    {"name": "ZKB", "pct": 1.25, "cap": 1.5, "fix": 5, "approx": true, "asOf": "2026-12"},
+    {"name": "UBS", "fix": 5, "fx": 2, "approx": true, "asOf": "2026-12"},
+    {"name": "Zak", "fix": 5, "fx": 2, "approx": true, "asOf": "2026-12"}
+   ],
+   "pay": [
+    {"name": "neon free", "pct": 0.35, "asOf": "2026-12"},
+    {"name": "Yuh", "pct": 0.95, "asOf": "2026-12"},
+    {"name": "ZKB", "pct": 1.25, "cap": 1.5, "asOf": "2026-12"},
+    {"name": "Migros Bank", "fix": 1.5, "asOf": "2026-12"},
+    {"name": "PostFinance", "pct": 1.5, "asOf": "2026-12"},
+    {"name": "UBS", "pct": 2, "min": 1, "asOf": "2026-12"},
+    {"name": "Zak", "pct": 2, "asOf": "2026-12"}
+   ]
+  },
+  "IE": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "AIB", "pct": 1, "min": 2, "cap": 6, "fx": 2.5, "asOf": "2026-09"},
+    {"name": "Bank of Ireland", "pct": 3.5, "min": 3.17, "cap": 11.43, "asOf": "2026-09"},
+    {"name": "PTSB", "pct": 3.5, "min": 3.17, "cap": 11.43, "asOf": "2026-06"}
+   ],
+   "pay": [
+    {"name": "AIB", "pct": 1.75, "min": 0.45, "cap": 11, "asOf": "2026-09"},
+    {"name": "PTSB", "pct": 1.75, "min": 0.46, "cap": 11.43, "asOf": "2026-06"},
+    {"name": "Bank of Ireland", "pct": 2, "cap": 11.43, "asOf": "2026-09"}
+   ]
+  },
+  "AT": {
+   "cur": "EUR",
+   "withdraw": [
+    {"name": "BAWAG", "pct": 0.75, "fix": 1.82, "asOf": "2025-11"},
+    {"name": "easybank", "pct": 0.75, "fix": 1.82, "asOf": "2025-11"},
+    {"name": "Oberbank", "pct": 0.75, "fix": 1.82, "asOf": "2025-11"},
+    {"name": "Volksbank", "pct": 0.75, "fix": 1.82, "asOf": "2025-11"},
+    {"name": "bank99", "pct": 0.75, "fix": 1.87, "asOf": "2025-11"}
+   ],
+   "pay": [
+    {"name": "BAWAG", "pct": 0.75, "fix": 1.09, "asOf": "2026-11"},
+    {"name": "easybank", "pct": 0.75, "fix": 1.09, "asOf": "2026-11"}
+   ]
+  },
+  "KW": {
+   "cur": "KWD",
+   "withdraw": [
+    {"name": "KFH", "pct": 2.5, "asOf": "2026-08"},
+    {"name": "NBK", "pct": 3, "min": 1.25, "approx": true, "asOf": ""},
+    {"name": "Boubyan Bank", "pct": 2.5, "fix": 1, "asOf": "2026-04"},
+    {"name": "Gulf Bank", "pct": 3, "fix": 1, "asOf": "2025-11"}
+   ],
+   "pay": [
+    {"name": "KFH", "pct": 2.5, "asOf": "2026-08"},
+    {"name": "Boubyan Bank", "pct": 2.5, "asOf": "2026-04"},
+    {"name": "Gulf Bank", "pct": 3, "asOf": "2025-11"}
+   ]
+  },
+  "QA": {
+   "cur": "QAR",
+   "withdraw": [
+    {"name": "QNB", "pct": 3, "fix": 15, "approx": true, "asOf": ""},
+    {"name": "Commercial Bank (CBQ)", "pct": 3.5, "fix": 15, "asOf": "2025-08"}
+   ],
+   "pay": [
+    {"name": "QNB", "pct": 3, "approx": true, "asOf": ""},
+    {"name": "Commercial Bank (CBQ)", "pct": 3.5, "asOf": "2025-08"}
    ]
   }
  },
